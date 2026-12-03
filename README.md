@@ -1,50 +1,22 @@
-# findMax
+# Count max, min, average
 
 ```mermaid
 flowchart TD
-    A([Start]) --> B[/Input array arr/]
-    B --> C[max = arr 0]
-    C --> D{i = 1}
-    D --> E{i < arr length?}
-    E -- No --> H[/Output max/]
-    E -- Yes --> F{arr i > max?}
-    F -- Yes --> G[max = arr i]
-    G --> I[i = i + 1]
-    F -- No --> I
-    I --> E
-    H --> J([End])
-```
-
-
-# findMin
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[/Input array arr/]
-    B --> C[min = arr 0]
-    C --> D{i = 1}
-    D --> E{i < arr length?}
-    E -- No --> H[/Output min/]
-    E -- Yes --> F{arr i < min?}
-    F -- Yes --> G[min = arr i]
-    G --> I[i = i + 1]
-    F -- No --> I
-    I --> E
-    H --> J([End])
-```
-
-# findAverage
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[/Input array arr/]
-    B --> E[sum = 0]
-    E --> F{i = 0}
-    F --> G{i < arr length?}
-    G -- Yes --> H[sum = sum + arr i]
-    H --> I[i = i + 1]
-    I --> G
-    G -- No --> J[avg = sum / arr length]
-    J --> K[/Output avg/]
-    K --> L([End])
+    A([START]) --> B[/Input array numbers/]
+    B --> C[max = numbers 0]
+    C --> D[min = numbers 0]
+    D --> E[sum = 0]
+    E --> F[i = 0]
+    F --> G{i < numbers length?}
+    G -- Yes --> H{numbers i > max?}
+    H -- Yes --> I[max = numbers i]
+    H -- No --> J{numbers i < min?}
+    I --> J
+    J -- Yes --> K[min = numbers i]
+    J -- No --> L[sum = sum + numbers i]
+    K --> L
+    L --> M[i = i + 1]
+    M --> G
+    G -- No --> N[avg = sum / numbers length]
+    N --> O([END])
 ```
