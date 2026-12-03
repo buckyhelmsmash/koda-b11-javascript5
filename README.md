@@ -32,3 +32,19 @@ flowchart TD
     I --> E
     H --> J([End])
 ```
+
+# findAverage
+
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Input array arr/]
+    B --> E[sum = 0]
+    E --> F{i = 0}
+    F --> G{i < arr length?}
+    G -- Yes --> H[sum = sum + arr i]
+    H --> I[i = i + 1]
+    I --> G
+    G -- No --> J[avg = sum / arr length]
+    J --> K[/Output avg/]
+    K --> L([End])
+```
