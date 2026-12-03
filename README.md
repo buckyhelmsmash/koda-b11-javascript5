@@ -1,4 +1,4 @@
-# Count Max
+# findMax
 
 ```mermaid
 flowchart TD
@@ -16,7 +16,7 @@ flowchart TD
 ```
 
 
-# Count Min
+# findMin
 
 ```mermaid
 flowchart TD
