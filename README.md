@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart TD
-    A([START]) --> B[/Input array numbers/]
+    A([START]) --> B[array numbers]
     B --> C[max = numbers 0]
     C --> D[min = numbers 0]
     D --> E[sum = 0]
